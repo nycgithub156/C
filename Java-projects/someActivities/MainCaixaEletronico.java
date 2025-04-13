@@ -76,9 +76,8 @@ public class MainCaixaEletronico {
         System.out.println("Enter the amount to withdraw:");
         float withdrawAmount = scan.nextFloat();
 
-
-        if (validateValue(withdrawAmount)){
-            if (withdrawAmount <= balance){
+        if (validateValue(withdrawAmount)) {
+            if (withdrawAmount <= balance) {
                 balance -= withdrawAmount;
                 System.out.println("Withdrawn: R$ " + withdrawAmount);
                 currentBalance();
@@ -95,9 +94,7 @@ public class MainCaixaEletronico {
     }
 
     public static boolean validateValue (float value) {
-        
         if (value < 0) return false;
-        
         return true;
     }
 }
