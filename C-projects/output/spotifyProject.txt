@@ -1,0 +1,46 @@
+1. Sistema de Músicas (500+ linhas)
+
+Cadastro dinâmico de músicas (malloc, realloc).
+
+Busca avançada (por nome, artista, álbum, ID).
+
+Player básico (simular play/pause/next com sleep()).
+
+Top hits (ordenar por popularidade).
+
+2. Playlists Dinâmicas (600+ linhas)
+
+Criar/Excluir playlists (alocação dinâmica).
+
+Adicionar/Remover músicas (lista encadeada).
+
+Playlists colaborativas (vários usuários editam).
+
+Playlists em "fila" (queue para reprodução).
+
+3. Usuários e Login (400+ linhas)
+
+Registro e login (senhas em arquivo .dat).
+
+Histórico de reprodução (lista encadeada).
+
+Recomendações (baseado no histórico).
+
+4. Sistema de Arquivos (300+ linhas)
+
+Salvar/Load de dados (.bin para structs).
+
+Backup automático (cópia de segurança).
+
+5. Menus e Interface (700+ linhas)
+
+CLI (Command Line Interface) estilo Spotify:
+
+1. Tocar música
+
+2. Minhas playlists
+
+3. Buscar
+
+4. Configurações
+
